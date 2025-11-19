@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    .container {
+      position: relative;
+    }
+
+    .modal {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, 50%);
+      width: 400px;
+      height: 100px;
+      background-color: whitesmoke;
+      display: none;
+    }
+
+    .modal .btn-close {
+      margin: 0;
+      text-align: end;
+    }
+
+    .modal-body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 50%;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="modal">
+        <button class="btn-close">x</button>
+        <div class="modal-body">
+          <h4>Some text in the modal</h4>
+        </div>
+      </div>
+      <h1>Model Modal</h1>
+      <button class="btnModal">Open Modal</button>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
